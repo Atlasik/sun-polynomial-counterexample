@@ -1,5 +1,7 @@
 # A Lean counterexample to Sun’s polynomial conjecture
 
+[![DOI](https://zenodo.org/badge/github/1483910279.svg)](https://doi.org/10.5281/zenodo.24842982)
+
 For the quartic $f(x)=-(4x^2+x-1)^2$, **every** polynomial $g$ in $\mathbb Z[x]$ makes $f+g^2$ reducible or zero.
 
 This disproves polynomial conjecture (i) in the comments of [OEIS A185636](https://oeis.org/A185636). Zhi-Wei Sun asked whether every nonconstant integer polynomial $f$ admits an integer polynomial $g$ of degree at most $\deg f$ such that both $f+g$ and $f+g^2$ are irreducible in $\mathbb Z[x]$. The prime-number conjecture in the same entry is a separate question.
@@ -49,3 +51,10 @@ The final axiom check should report
 ## Attribution and review
 
 OpenAI Codex generated the counterexample and the Lean formalization during an AI-assisted research session. Lean checked the formal proof. Priority remains open. If you know of an earlier solution or see a discrepancy between the OEIS statement and the formalization, please open an issue with the details.
+
+## Citation
+
+This formalization is archived on Zenodo.
+
+- [Published release](https://doi.org/10.5281/zenodo.24842983)
+- [Latest version](https://doi.org/10.5281/zenodo.24842982)
